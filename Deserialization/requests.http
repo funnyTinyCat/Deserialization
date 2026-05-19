@@ -1,0 +1,42 @@
+GET http://localhost:5237/
+
+###
+
+POST http://localhost:5237/auto/
+Content-Type: application/json
+
+{
+    "userName": "Alice",
+    "userAge": 25
+}
+
+###
+
+POST http://localhost:5237/json/
+Content-Type: application/json
+
+{
+    "userName": "Bruno",
+    "userAge": 35
+}
+
+###
+
+POST http://localhost:5237/custom-options/
+Content-Type: application/json
+
+{
+    "userName": "Charlie",
+    "userAge": 40,
+    "extraField": "This field is ignored."
+}
+
+###
+
+POST http://localhost:5237/xml/
+Content-Type: application/xml
+
+<Person>
+    <UserName>Frank</UserName>
+    <UserAge>50</UserAge>
+</Person>
